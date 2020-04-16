@@ -1,3 +1,6 @@
+## Requirements:
+Please note that for running the SQRL client on Linux, a desktop environment / xdg-desktop is required!
+
 ## Install dependencies
 
 In a terminal, run the following command:
