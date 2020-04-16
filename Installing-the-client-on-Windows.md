@@ -1,5 +1,3 @@
-# Installing the Client on Windows
-
 - Go to the project's `Releases` page on Github: [https://github.com/sqrldev/SQRLDotNetClient/releases](https://github.com/sqrldev/SQRLDotNetClient/releases)
 - Download the latest Installer binary: `SQRLPlatformAwareInstaller_win.exe`
 - Go to your download folder and run `SQRLPlatformAwareInstaller_win.exe`
