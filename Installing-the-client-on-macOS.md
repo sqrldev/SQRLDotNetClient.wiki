@@ -14,7 +14,7 @@ brew install mono-libgdiplus
 - Open Terminal, `cd` into the download folder and run the following commands:
 
   ```shell
-  chmod a+x ./SQRLPlatformAwareInstaller_osx.dms
+  chmod +x ./SQRLPlatformAwareInstaller_osx
   ./SQRLPlatformAwareInstaller_osx.dms
   ```
 
