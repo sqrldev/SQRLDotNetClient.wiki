@@ -11,7 +11,7 @@ brew install mono-libgdiplus
 - Go to the project's `Releases` page on Github at: https://github.com/sqrldev/SQRLDotNetClient/releases
 - Select `Assets` on the latest release
 - Download `SQRLPlatformAwareInstaller_osx`
-- Open Terminal, `cd` into the download folder and run the following commands:
+- Open Terminal (under Applications\Utilities), `cd` into the `Downloads` folder and run the following commands:
 
   ```shell
   chmod +x ./SQRLPlatformAwareInstaller_osx
