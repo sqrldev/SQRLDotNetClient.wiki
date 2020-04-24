@@ -15,7 +15,7 @@ brew install mono-libgdiplus
 
   ```shell
   chmod +x ./SQRLPlatformAwareInstaller_osx
-  ./SQRLPlatformAwareInstaller_osx.dms
+  ./SQRLPlatformAwareInstaller_osx
   ```
 
 - You may get a security prompt at this point about unknown developer
