@@ -35,7 +35,7 @@ brew install mono-libgdiplus
 - Go back to the Terminal and launch the Installer again:
 
   ```shell
-  ./SQRLPlatformAwareInstaller_osx.dms
+  ./SQRLPlatformAwareInstaller_osx
   ```
 
 - This time, on the message, click `Open`
