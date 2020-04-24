@@ -1,5 +1,5 @@
 ## Install dependencies:
-- Open a terminal and run the following commands:
+- Open a terminal (under Applications\Utilities) and run the following commands:
 
 ```shell
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
