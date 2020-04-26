@@ -15,7 +15,7 @@ sudo apt-get install -y libgdiplus
 - Open a terminal, `cd` into your download location and run the following commands:
 
 ```shell
-tar -xvf ./SQRLPlatformAwareInstaller_linux.tar.gz
+tar -xvf SQRLPlatformAwareInstaller_linux.tar.gz
 ./SQRLPlatformAwareInstaller_linux
 ```
 
