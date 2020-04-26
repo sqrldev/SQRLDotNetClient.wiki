@@ -11,8 +11,7 @@ sudo apt-get install -y libgdiplus
 ## Install the client
 
 - Go to the project's `Releases` page on Github at: https://github.com/sqrldev/SQRLDotNetClient/releases
-- Select `Assets` on the latest release
-- Download `SQRLPlatformAwareInstaller_linux.tar.gz`
+- Select `Assets` on the latest release and download `SQRLPlatformAwareInstaller_linux.tar.gz`
 - Open a terminal, `cd` into your download location and run the following commands:
 
 ```shell
